@@ -17,6 +17,11 @@ Inject HTML into all elements with the classname ".foo"
 {{ entry.body | retconInject( '.foo', '<div class="myInjectedContainer">Hello world!</div>' ) }}
 ```
 
+Inject HTML into all elements with the classname ".foo", replacing existing content
+```twig
+{{ entry.body | retconInject( '.foo', '<div class="myInjectedContainer">Hello world!</div>', true ) }}
+```
+
 ## Parameters
 
 **@selectors** Mixed  
@@ -24,4 +29,8 @@ String value or Array of string values
 Examples: `"p"` `".foo"` `"#bar"` `"div.baz"`  
 
 **@toInject** String  
-The content you want to inject.
+The content you want to inject.  
+
+**@overwrite** Boolean  
+Optional, default `false` 
+If `true`, removes any existing content in the container
