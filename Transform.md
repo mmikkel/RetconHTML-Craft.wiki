@@ -1,6 +1,6 @@
 _Please note that image transforms is only supported for local sources, for now._
 
-## Usage
+## Usage & examples
 
 **Named transforms**
 ```twig
@@ -29,6 +29,12 @@ _Please note that image transforms is only supported for local sources, for now.
 ```php
 <?php echo craft()->retconHtml->transform( $entry->body, array( 'width' => 1024, 'height' => 768, 'mode' => 'fit' ) ); ?>
 ```
+
+**Input**  
+<img src="/uploads/images/image.jpg" />
+
+**Output**  
+<img src="/uploads/images/_someTransform/image.jpg />
 
 ## Parameters
 
