@@ -1,7 +1,7 @@
 ### Features
 
 #### Images
-* Bulk image transforms
+* [Bulk image transforms](/transform)
 * Rewrite images lazy loading
 * Add missing alt tags
 
