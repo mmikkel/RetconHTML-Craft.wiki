@@ -1,14 +1,12 @@
-### Methods
+### Features
 
 #### Images
-* Apply bulk image transforms
-* Rewrite img tags for lazy loading
+* Bulk image transforms
+* Rewrite images lazy loading
 * Add missing alt tags
 
-#### HTML attributes
-* Add/replace attributes
-
 #### DOM manipulation
+* Add/replace attributes
 * Wrap elements
 * Unwrap elements
 * Remove elements
