@@ -1,4 +1,4 @@
-## Retcon HTML
+## Introduction
 
 Retcon HTML is a small [Craft CMS](http://buildwithcraft.com) plugin offering a series of easy-to-use Twig filters for manipulating HTML content.
 
