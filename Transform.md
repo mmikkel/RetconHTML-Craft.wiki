@@ -10,7 +10,7 @@ _Please note that image transforms is only supported for local sources, for now.
 {{ entry.body | retcon( 'transform', 'yourNamedTransform' ) }}
 ```
 ```twig
-{{ craft.retconHtml.transform( 'yourNamedTransform' ) }}
+{{ craft.retconHtml.transform( entry.body, 'yourNamedTransform' ) }}
 ```
 ```php
 <?php echo craft()->retconHtml->transform( $entry->body, 'yourNamedTransform' ); ?>
