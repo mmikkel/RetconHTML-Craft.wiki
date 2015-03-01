@@ -30,11 +30,10 @@ _Please note that image transforms is only supported for local sources, for now.
 <?php echo craft()->retconHtml->transform( $entry->body, array( 'width' => 1024, 'height' => 768, 'mode' => 'fit' ) ); ?>
 ```
 
-**Input**  
-`<img src="/uploads/images/image.jpg" />`
-
-**Output**  
-`<img src="/uploads/images/_someTransform/image.jpg />`
+**Full example**  
+Input: `<img src="/uploads/images/image.jpg" />`  
+Filter: `{{ content | retconTransform( 'someTransform' ) }}`  
+Output: `<img src="/uploads/images/_someTransform/image.jpg />`  
 
 ## Parameters
 
