@@ -1,0 +1,36 @@
+This filter will swap out the `src` attribute of any `<img>` tags with a 1x1 px, base64 encoded GIF. The original source will be put in a data attribute, and the class "lazy" will be applied. This makes it easy to implement [lazy loading](http://www.appelsiini.net/projects/lazyload), even for images embedded in Redactor fields.
+
+Note that Retcon HTML does _not_ queue up any JavaScript; you're free to use whatever you want for the actual lazy loading.
+
+## Usage
+
+_Without parameters (default options)_
+```twig
+{{ entry.body | retconLazy }}
+```
+```twig
+{{ entry.body | retcon( 'lazy' ) }}
+```
+```twig
+{{ craft.retconHtml.lazy( entry.body ) }}
+```
+```php
+<?php echo craft()->retconHtml->lazy( $entry->body ); ?>
+```
+
+_With custom class and data attribute names_
+```twig
+{{ entry.body | retconLazy( 'myLazyClass', 'orgsrc' ) }}
+```
+
+## Parameters
+
+**@className** String  
+_Optional, default_ lazy
+
+**@attributeName** String  
+_Optional, default_ original
+
+### Resources
+
+<http://www.appelsiini.net/projects/lazyload>
