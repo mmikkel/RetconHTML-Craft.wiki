@@ -26,10 +26,14 @@ _With custom class and data attribute names_
 ## Parameters
 
 **@className** String  
-_Optional, default_ lazy
+_Optional, default_ "lazy"
 
 **@attributeName** String  
-_Optional, default_ original
+_Optional, default_ "original"
+
+## Tips
+
+If you're also applying [transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform), make sure to apply the lazy filter after the former.
 
 ### Resources
 
