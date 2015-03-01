@@ -31,10 +31,10 @@ _Please note that image transforms is only supported for local sources, for now.
 ```
 
 **Input**  
-<img src="/uploads/images/image.jpg" />
+`<img src="/uploads/images/image.jpg" />`
 
 **Output**  
-<img src="/uploads/images/_someTransform/image.jpg />
+`<img src="/uploads/images/_someTransform/image.jpg />`
 
 ## Parameters
 
