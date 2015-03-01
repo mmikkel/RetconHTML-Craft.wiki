@@ -1,6 +1,8 @@
-### Features
+### Docs TOC
 
-[Introduction & basic usage](https://github.com/mmikkel/RetconHTML-Craft/wiki)  
+[Introduction, basic usage and settings](https://github.com/mmikkel/RetconHTML-Craft/wiki)  
+
+#### Features
 
 **Images**  
 [Bulk transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)  
