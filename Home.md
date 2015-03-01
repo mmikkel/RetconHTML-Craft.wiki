@@ -76,3 +76,14 @@ Inject strings or HTML
 
 **hTagCorrect**  
 Corrects invalid header hierachies – e.g. converting any `<h2>` tags to `<h4>` if they appear _after_ a `<h3>`
+
+### Settings
+
+#### Base transform path
+By default, Retcon HTML will store any transformed images to a subfolder below the original image (identical to Craft's behaviour when applying transforms to an AssetFileModel). If you want to store transforms somewhere else, you can set a different base path here. Make sure that the folder is writable!
+
+#### Base transform URL
+Self explanatory.
+
+#### Encoding
+HTML output will be encoded to **UTF-8** by default, but you can set the encoding to be anything you want.
