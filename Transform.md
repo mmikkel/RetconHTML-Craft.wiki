@@ -6,7 +6,6 @@ _Please note that image transforms is only supported for local sources, for now.
 ```twig
 {{ entry.body | retconTransform( 'yourNamedTransform' ) }}
 ```
-or
 ```twig
 {{ entry.body | retcon( 'transform', 'yourNamedTransform' ) }}
 ```
@@ -15,10 +14,12 @@ or
 ```twig
 {{ entry.body | retconTransform( { width : 1024, height : 768, mode : 'fit' } ) }}
 ```
-or
 ```twig
 {{ entry.body | retcon( 'transform', { width : 1024, height : 768, mode : 'fit' } ) }}
 ```
+
+## Result
+The transformed is applied to all (local) images; the transformed version is stored in the same folder as the original, under a subfolder named after the transform handle or a concatenation of transform properties (unless a different base path for transforms is set in the plugin's settings).
 
 ### Parameters
 
