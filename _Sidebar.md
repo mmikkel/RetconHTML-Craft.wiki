@@ -14,5 +14,3 @@
 [Change tag type/name](https://github.com/mmikkel/RetconHTML-Craft/wiki/Change)  
 [Inject content](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)   
 [Correct header hierarchy](https://github.com/mmikkel/RetconHTML-Craft/wiki/HTagCorrect)  
-
-#### [Plugin settings](https://github.com/mmikkel/RetconHTML-Craft/wiki/Settings)
