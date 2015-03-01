@@ -1,11 +1,11 @@
 ### Features
 
-#### Images
+**Images**  
 [Bulk image transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)  
 [Rewrite images lazy loading](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)  
 [Add missing alt tags](https://github.com/mmikkel/RetconHTML-Craft/wiki/AutoAlt)  
 
-#### DOM manipulation
+**DOM manipulation**  
 [Add/replace attributes](https://github.com/mmikkel/RetconHTML-Craft/wiki/Attr)  
 [Wrap elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Wrap)  
 [Unwrap elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Unwrap)  
