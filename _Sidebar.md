@@ -1,8 +1,8 @@
 ### Features
 
 **Images**  
-[Bulk image transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)  
-[Rewrite /<img> for lazy loading](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)  
+[Bulk transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)  
+[Lazy loading](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)  
 [Add missing alt tags](https://github.com/mmikkel/RetconHTML-Craft/wiki/AutoAlt)  
 
 **DOM manipulation**  
