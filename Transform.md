@@ -1,20 +1,23 @@
-## Transform
-
 _Please note that image transforms is only supported for local sources, for now._
 
-### Usage
+## Usage
 
-#### Named transforms
+### Named transforms
 ```twig
 {{ entry.body | retconTransform( 'yourNamedTransform' ) }}
 {{ entry.body | retcon( 'transform', 'yourNamedTransform' ) }}
 ```
 
-#### Inline transforms
+### Inline transforms
 ```twig
 {{ entry.body | retconTransform( { width : 1024, height : 768, mode : 'fit' } ) }}
 {{ entry.body | retcon( 'transform', { width : 1024, height : 768, mode : 'fit' } ) }}
 ```
+
+### Parameters
+
+@transform Mixed
+Handle for named transform (String), or Array containing transform properties
 
 ### Resources
 
