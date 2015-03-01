@@ -16,7 +16,7 @@ _Please note that image transforms is only supported for local sources, for now.
 
 ### Parameters
 
-@transform Mixed
+@transform Mixed  
 Handle for named transform (String), or Array containing transform properties
 
 ### Resources
