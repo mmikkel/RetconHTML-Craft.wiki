@@ -33,7 +33,7 @@ _Optional, default_ "original"
 
 ## Tips
 
-If you're also applying [transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform), make sure to apply the lazy filter after the former.
+Make sure to apply the **lazy** filter _after_ [transform](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform) if you're using both.
 
 ### Resources
 
