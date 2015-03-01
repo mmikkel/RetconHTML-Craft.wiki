@@ -1,5 +1,7 @@
 ### Features
 
+[Introduction & basic usage](https://github.com/mmikkel/RetconHTML-Craft/wiki)  
+
 **Images**  
 [Bulk transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)  
 [Lazy loading](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)  
