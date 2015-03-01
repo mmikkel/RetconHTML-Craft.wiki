@@ -62,6 +62,7 @@ echo craft()->retconHtml->retcon( $entry->body, array(
     array( 'attr', '.foo', array( 'class' => 'bar' ) ),
 ) );
 ?>
+````
 
 ### Methods
 
@@ -93,10 +94,10 @@ Removes everything but the elements matching the given selector(s)
 Changes tag type
 
 **[inject](https://github.com/mmikkel/RetconHTML-Craft/wiki/Inject)**  
-Inject strings or HTML
+Inject strings or HTML  
 
 **[hTagCorrect](https://github.com/mmikkel/RetconHTML-Craft/wiki/HTagCorrect)**  
-Corrects invalid header hierachies _(this filter is coming soon)_
+Corrects invalid header hierarchies _(this filter is coming soon)_  
 
 ***
 
