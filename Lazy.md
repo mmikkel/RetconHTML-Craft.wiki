@@ -26,10 +26,10 @@ _With custom class and data attribute names_
 ## Parameters
 
 **@className** String  
-_Optional, default_ "lazy"
+_Optional, default_ `"lazy"`
 
 **@attributeName** String  
-_Optional, default_ "original"
+_Optional, default_ `"original"`
 
 ## Tips
 
