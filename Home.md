@@ -1,8 +1,8 @@
 ## Got WYSIWYG?
 
-**Retcon HTML** is a small [Craft CMS](http://buildwithcraft.com) plugin offering a series of easy-to-use Twig filters for manipulating HTML content.
-
 Ever have a client put 4 MB PNG files in their Redactor fields, failing to apply any of your meticulously crafted image transforms? Writers consistently using the `<strong>` tag for headers? Have you ever needed to implement lazy loading of images embedded in WYSIWYG content, or wanted to remove pesky inline styles without breaking a sweat? This is for you.
+
+**Retcon HTML** is a small [Craft CMS](http://buildwithcraft.com) plugin offering a series of easy-to-use Twig filters for manipulating HTML content.
 
 ***
 
@@ -38,7 +38,7 @@ If you prefer, Retcon also includes a "catch-all" filter, taking the filter name
 <?php echo craft()->retconHtml->retcon( $entry->body, 'transform', 'someImageTransform' ); ?>
 ```
 
-And finally, you'll also be able to apply several operations in one go, for a theoretical performance gain. Each index in the operation array will be either a String value (with the operation name) if there are no arguments, or an array (where the operation name is the first index) if there are.
+And finally, you'll also be able to apply several operations in one go (for a _theoretical_ performance gain). Each index in the operation array will be either a String value (filter name) if there are no arguments, or an array of arguments (where the filter name should be the first index).
 
 ```twig
 {{ entry.body | retcon( [
