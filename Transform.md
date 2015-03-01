@@ -2,15 +2,21 @@ _Please note that image transforms is only supported for local sources, for now.
 
 ## Usage
 
-### Named transforms
+**Named transforms**
 ```twig
 {{ entry.body | retconTransform( 'yourNamedTransform' ) }}
+```
+or
+```twig
 {{ entry.body | retcon( 'transform', 'yourNamedTransform' ) }}
 ```
 
-### Inline transforms
+**Inline transforms**
 ```twig
 {{ entry.body | retconTransform( { width : 1024, height : 768, mode : 'fit' } ) }}
+```
+or
+```twig
 {{ entry.body | retcon( 'transform', { width : 1024, height : 768, mode : 'fit' } ) }}
 ```
 
