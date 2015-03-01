@@ -44,37 +44,37 @@ And finally, you'll also be able to apply several operations in one go, for a th
 
 ### Methods
 
-**transform**  
+**[transform](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)**  
 Apply a named or inline image transform to all images
 
-**lazy**  
+**[lazy](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)**  
 Replaces the _src_ attribute of image tags with a transparent, 1x1 px base64 encoded gif, retaining the original source in a data attribute
 
-**autoAlt**  
+**[autoAlt](https://github.com/mmikkel/RetconHTML-Craft/wiki/AutoAlt)**  
 Adds filename as alternative text for images missing alt tags 
 
-**attr**  
+**[attr](https://github.com/mmikkel/RetconHTML-Craft/wiki/Attr)**  
 Adds and/or replaces a set of attributes and attribute values – e.g. `class`. Can be used to remove inline styles.
 
-**wrap**  
+**[wrap](https://github.com/mmikkel/RetconHTML-Craft/wiki/Wrap)**  
 Wraps stuff in other stuff
 
-**unwrap**  
+**[unwrap](https://github.com/mmikkel/RetconHTML-Craft/wiki/Unwrap)**  
 Removes parent node, retaining all children
 
-**remove**  
+**[remove](https://github.com/mmikkel/RetconHTML-Craft/wiki/Remove)**  
 Removes all elements matching the given selector(s)
 
-**only**  
+**[only](https://github.com/mmikkel/RetconHTML-Craft/wiki/Only)**  
 Removes everything but the elements matching the given selector(s)
 
-**change**  
+**[change](https://github.com/mmikkel/RetconHTML-Craft/wiki/Change)**  
 Changes tag type
 
-**inject**  
+**[inject](https://github.com/mmikkel/RetconHTML-Craft/wiki/Inject)**  
 Inject strings or HTML
 
-**hTagCorrect**  
+**[hTagCorrect](https://github.com/mmikkel/RetconHTML-Craft/wiki/HTagCorrect)**  
 Corrects invalid header hierachies – e.g. converting any `<h2>` tags to `<h4>` if they appear _after_ a `<h3>`
 
 ***
