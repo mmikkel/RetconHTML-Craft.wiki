@@ -14,22 +14,28 @@ _Retcon HTML_ uses [DOMDocument](http://php.net/manual/en/class.domdocument.php)
 {{ entry.body | retconTransform( 'someImageTransform' ) }}
 ```
 
-It can, however, also be used with template methods:
+All methods, however, can also be called as template methods:
 
 ```twig
 {{ craft.retconHtml.transform( entry.body, 'someImageTransform' ) }}
 ```
 
-...or as a service, if you ever want to use it in your PHP:
+...or as through a Recton HTML service, if you ever want to use it in your PHP:
 
 ```php
 <?php echo craft()->retconHtml->transform( $entry->body, 'someImageTransform' ); ?>
 ```
 
-If you prefer, Retcon includes a "catch-all" filter, taking your wanted operation as its first argument:
+If you prefer, Retcon also includes a "catch-all" filter, taking the filter name as its first argument:
 
 ```twig
 {{ entry.body | retcon( 'transform', 'someImageTransform' ) }}
+```
+```twig
+{{ craft.retconHtml.retcon( entry.body, 'transform', 'someImageTransform' ) }}
+```
+```php
+<?php echo craft()->retconHtml->retcon( $entry->body, 'transform', 'someImageTransform' ); ?>
 ```
 
 And finally, you'll also be able to apply several operations in one go, for a theoretical performance gain. Each index in the operation array will be either a String value (with the operation name) if there are no arguments, or an array (where the operation name is the first index) if there are.
@@ -41,6 +47,21 @@ And finally, you'll also be able to apply several operations in one go, for a th
     [ 'attr', '.foo', { 'class' : 'bar' } ]
 ] ) }}
 ```
+```twig
+{{ craft.retconHtml.retcon( entry.body, [
+    [ 'transform', 'someImageTransform' ],
+    'lazy',
+    [ 'attr', '.foo', { 'class' : 'bar' } ]
+] ) }}
+```
+```php
+<?php
+echo craft()->retconHtml->retcon( $entry->body, array(
+    array( 'transform', 'someImageTransform' ),
+    'lazy',
+    array( 'attr', '.foo', array( 'class' => 'bar' ) ),
+) );
+?>
 
 ### Methods
 
@@ -75,7 +96,7 @@ Changes tag type
 Inject strings or HTML
 
 **[hTagCorrect](https://github.com/mmikkel/RetconHTML-Craft/wiki/HTagCorrect)**  
-Corrects invalid header hierachies – e.g. converting any `<h2>` tags to `<h4>` if they appear _after_ a `<h3>`
+Corrects invalid header hierachies _(this filter is coming soon)_
 
 ***
 
