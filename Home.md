@@ -75,4 +75,4 @@ Changes tag type
 Inject strings or HTML
 
 **hTagCorrect**  
-Corrects invalid header hierachies – e.g. converting any `<h2>` tags after `<h3>` tags to `<h4>`
+Corrects invalid header hierachies – e.g. converting any `<h2>` tags to `<h4>` if they appear _after_ a `<h3>`
