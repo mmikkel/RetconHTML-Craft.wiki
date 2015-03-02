@@ -24,5 +24,5 @@ String value or Array of string values
 Examples: `"p"` `".foo"` `"#bar"` `"div.baz"`  
 
 **@toTag** String  
-The tag type you want to convert to
+The tag type you want to convert to  
 Examples: `"p"` `"div"` `"span"`
