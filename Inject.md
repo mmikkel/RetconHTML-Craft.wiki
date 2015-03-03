@@ -1,6 +1,6 @@
 Inject HTML or String value into matching selectors.  
 
-Injected content will be appended to the container – unless you pass `true` for the `@overwrite` argument, in which case the container will be _cleared_ before adding the new content.  
+Injected content will be _appended_ to the container – unless you pass `true` for the `@overwrite` argument, in which case all existing content in the container will be removed.  
 
 ## Usage/examples
 
