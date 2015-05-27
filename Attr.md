@@ -4,17 +4,17 @@
 
 Set class for all p tags (will remove any existing classes)
 ```twig
-{{ entry.body | retconAttr( 'p', { 'class' : '.someClass' } ) }}
+{{ entry.body | retconAttr( 'p', { 'class' : 'someClass' } ) }}
 ```
 
 Add a class for all p tags (will not remove any existing classes)
 ```twig
-{{ entry.body | retconAttr( 'p', { 'class' : '.someClass' }, false ) }}
+{{ entry.body | retconAttr( 'p', { 'class' : 'someClass' }, false ) }}
 ```
 
 Add a class to several selectors at once
 ```twig
-{{ entry.body | retconAttr( [ '.foo', '.bar' ], { 'class' : '.someClass' } ) }}
+{{ entry.body | retconAttr( [ '.foo', '.bar' ], { 'class' : 'someClass' } ) }}
 ```
 
 Remove inline styles for all elements
