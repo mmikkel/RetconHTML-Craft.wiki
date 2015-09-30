@@ -18,3 +18,6 @@
 [Change tag type/name](https://github.com/mmikkel/RetconHTML-Craft/wiki/Change)  
 [Inject content](https://github.com/mmikkel/RetconHTML-Craft/wiki/Inject)   
 [Correct header hierarchy](https://github.com/mmikkel/RetconHTML-Craft/wiki/HTagCorrect)  
+
+**Misc**  
+[Replace strings with preg_replace](https://github.com/mmikkel/RetconHTML-Craft/wiki/Replace)  
