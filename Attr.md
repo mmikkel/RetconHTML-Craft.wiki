@@ -27,6 +27,16 @@ Add multiple attributes
 {{ entry.body | retconAttr( '.foo', { 'class' : 'bar', 'data-baz' : 'qux' } ) }}
 ```
 
+Add an attribute without a value  
+```twig
+{{ entry.body | retconAttr( 'script', { 'async' : true } ) }}
+```
+
+Remove attributes
+```twig
+{{ entry.body | retconAttr( 'img', { 'width' : false, 'height' : false } ) }}
+```
+
 ## Parameters
 
 **@selectors** Mixed  
