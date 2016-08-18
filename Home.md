@@ -69,6 +69,9 @@ echo craft()->retconHtml->retcon( $entry->body, array(
 **[transform](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)**  
 Apply a named or inline image transform to all images
 
+**[srcset](https://github.com/mmikkel/RetconHTML-Craft/wiki/srcset)**  
+Apply an array of named or inline image transform to all images for responsive image support
+
 **[lazy](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)**  
 Replaces the _src_ attribute of image tags with a transparent, 1x1 px base64 encoded gif, retaining the original source in a data attribute
 
@@ -77,6 +80,9 @@ Adds filename as alternative text for images missing alt tags
 
 **[attr](https://github.com/mmikkel/RetconHTML-Craft/wiki/Attr)**  
 Adds and/or replaces a set of attributes and attribute values – e.g. `class`. Can be used to remove inline styles.
+
+**[renameAttr](https://github.com/mmikkel/RetconHTML-Craft/wiki/renameAttr)**  
+Renames HTML attributes, retaining attribute values  
 
 **[wrap](https://github.com/mmikkel/RetconHTML-Craft/wiki/Wrap)**  
 Wraps stuff in other stuff
