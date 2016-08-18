@@ -102,9 +102,6 @@ Changes tag type
 **[inject](https://github.com/mmikkel/RetconHTML-Craft/wiki/Inject)**  
 Inject strings or HTML  
 
-**[hTagCorrect](https://github.com/mmikkel/RetconHTML-Craft/wiki/HTagCorrect)**  
-Corrects invalid header hierarchies _(this filter is coming soon)_  
-
 ***
 
 #### Settings
