@@ -100,10 +100,10 @@ Set to `false` to prevent Retcon from replacing the `src` attribute with a base6
 
 ### Resources
 
-<https://responsiveimages.org/>
-<https://github.com/aelvan/Imager-Craft#usage>
-<https://css-tricks.com/responsive-images-youre-just-changing-resolutions-use-srcset/>
-<http://craftcms.com/docs/image-transforms>
-<http://scottjehl.github.io/picturefill/>
-<https://github.com/aFarkas/lazysizes>
-<https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform>
+<https://responsiveimages.org/>  
+<https://github.com/aelvan/Imager-Craft#usage>  
+<https://css-tricks.com/responsive-images-youre-just-changing-resolutions-use-srcset/>  
+<http://craftcms.com/docs/image-transforms>  
+<http://scottjehl.github.io/picturefill/>  
+<https://github.com/aFarkas/lazysizes>  
+<https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform>  
