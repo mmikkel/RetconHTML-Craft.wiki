@@ -6,6 +6,7 @@
 
 **Images**  
 [Bulk transforms](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)  
+[Responsive images](https://github.com/mmikkel/RetconHTML-Craft/wiki/srcset)  
 [Lazy loading](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)  
 [Add missing alt tags](https://github.com/mmikkel/RetconHTML-Craft/wiki/AutoAlt)  
 
