@@ -6,7 +6,7 @@ Also note that the srcset spec is not supported in all browsers. Retcon doesn't 
 
 **If you have the excellent [Imager plugin](https://github.com/aelvan/Imager-Craft) by [@aelvan](https://github.com/aelvan) installed, Retcon will use that to transform your images (unless you for some reason don't want that, in which case you can turn it off in Retcon's settings.**
 
-_If you don't use Imager, please note that Retcon will _not_ transform external images (Imager will, though!)._  
+_If you don't use Imager, please note that Retcon will **not** transform external images (Imager will, though!)._  
 
 Also, see the docs for the [`retconTransform`](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform) filter, for more info on how Retcon applies bulk image transforms to `<img>` tags in HTML content.  
 
