@@ -1,0 +1,109 @@
+For simple responsive images, you can apply the `srcset` filter. The `srcset` filter accepts both named and inline transforms (see below for examples).  
+
+Please note that only the `w` descriptor is available, for now. If you don't supply a `sizes` parameter, the browser will assume `"100vw"`.  
+
+Also note that the srcset spec is not supported in all browsers. Retcon doesn't queue up any polyfills, so you're free to use whatever you want to ensure support in older browsers – I recommend [Picturefill](http://scottjehl.github.io/picturefill/).  
+
+**If you have the excellent [Imager plugin](https://github.com/aelvan/Imager-Craft) by [@aelvan](https://github.com/aelvan) installed, Retcon will use that to apply all transforms (unless you for some reason don't want that, in which case you can turn it off in Retcon's settings.**
+
+_If you don't use Imager, please note that Retcon will _not_ transform external images (Imager will, though!)._  
+
+Also, see the docs for the [`retconTransform`](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform) filter, for more info on how Retcon applies bulk image transforms to `<img>` tags in HTML content.  
+
+## Usage & examples
+
+**Basic usage (named and inline transforms)**   
+
+```twig
+{{ entry.body|retconSrcset([
+    'yourNamedTransform',
+    {width: 420},
+    'someOtherTransform'
+]) }}
+```
+```twig
+{{ entry.body|retcon('srcset', [
+    'yourNamedTransform',
+    {width: 420},
+    'someOtherTransform'
+]) }}
+```
+```twig
+{{ craft.retconHtml.srcset(entry.body, [
+    'yourNamedTransform',
+    {width: 420},
+    'someOtherTransform'
+]) }}
+```
+```php
+<?php echo craft()->retconHtml->transform($entry->body, ['yourNamedTransform', ['width' => 420], 'someOtherTransform']); ?>
+```
+
+**Adding a `sizes` attribute**  
+
+```twig
+{{ entry.body|retconSrcset(
+    [
+        {width: 375},
+        {width: 480},
+        {width: 768}
+    ],
+    '(min-width: 40em) 80vw, 100vw'
+) }}
+```
+
+**Disabling the base64 encoded src attribute**  
+By default, this filter replaces the original `src` attribute with a base64 encoded SVG. If you have a problem with that, pass `false` as the third parameter:  
+
+```twig
+{{ entry.body|retconSrcset(
+    [
+        {width: 375},
+        {width: 480},
+        {width: 768}
+    ],
+    '(min-width: 40em) 80vw, 100vw',
+    false
+) }}
+```
+
+**Lazy loading srcset**  
+
+If you want to lazy load your srcset images, you'll have to jump through some hoops. Here's an example targeting the [Lazysizes](https://github.com/aFarkas/lazysizes) syntax, using the [`retconRenameAttr`](https://github.com/mmikkel/RetconHTML-Craft/wiki/renameAttr) filter to rename the `srcset` and `sizes` attributes:  
+
+```twig
+{{ entry.body|retconSrcset(
+    [
+        {width: 375},
+        {width: 480},
+        {width: 768}
+    ],
+    'auto'
+)|retconRenameAttr({
+    srcset: 'data-srcset',
+    sizes: 'data-sizes'
+})|retconAttr({
+    class: 'lazyload'
+}) }}
+```
+
+## Parameters
+
+**@transforms** Array  
+Array containing named (string) or inline (object) transforms  
+
+**@sizes** String  
+The string that should be added to the `<img>` tag's `sizes` attribute (optional)  
+
+**@base64src** Boolean  
+Set to `false` to prevent Retcon from replacing the `src` attribute with a base64 encoded string  
+
+### Resources
+
+<https://responsiveimages.org/>
+<https://github.com/aelvan/Imager-Craft#usage>
+<https://css-tricks.com/responsive-images-youre-just-changing-resolutions-use-srcset/>
+<http://craftcms.com/docs/image-transforms>
+<http://scottjehl.github.io/picturefill/>
+<https://github.com/aFarkas/lazysizes>
+<https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform>
