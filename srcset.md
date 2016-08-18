@@ -79,10 +79,10 @@ If you want to lazy load your srcset images, you'll have to jump through some ho
         {width: 768}
     ],
     'auto'
-)|retconRenameAttr({
+)|retconRenameAttr('img', {
     srcset: 'data-srcset',
     sizes: 'data-sizes'
-})|retconAttr({
+})|retconAttr('img', {
     class: 'lazyload'
 }) }}
 ```
