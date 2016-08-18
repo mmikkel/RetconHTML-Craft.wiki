@@ -1,4 +1,4 @@
-This filter will swap out the `src` attribute of any `<img>` tags with a 1x1 px, base64 encoded GIF. The original source will be put in a data attribute called "original", and the class "lazy" will be applied. This makes it easy to implement [lazy loading](http://www.appelsiini.net/projects/lazyload), even for images embedded in Redactor fields.
+This filter will swap out the `src` attribute of any `<img>` tags with a 1x1 px, base64 encoded SVG, retaining the original image's aspect ratio. The original source will be put in a data attribute called `original`, and the class `lazy` will be applied. This makes it easy to implement [lazy loading](http://www.appelsiini.net/projects/lazyload), even for images embedded in Redactor fields.
 
 Note that Retcon HTML does _not_ queue up any JavaScript; you're free to use whatever you want for the actual lazy loading.
 
