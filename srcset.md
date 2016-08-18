@@ -1,6 +1,6 @@
-For simple responsive images, you can apply the `srcset` filter. By passing an array of transforms (named and/or inline), Retcon will bulk transform all images in your HTML and apply a `srcset` attribute to the DOM nodes.  You can also pass in a custom `sizes` attribute, and even lazy load your srcset images (see below for examples).  
+By passing an array of transforms (named and/or inline), Retcon will bulk transform all images in your HTML and apply a `srcset` attribute to the `<img>` DOM nodes.  You can also pass in a custom `sizes` attribute, and even lazy load your srcset images (see below for examples).  
 
-Please note that only the `w` descriptor is available, for now, and if you don't supply a `sizes` parameter, the browser will assume `"100vw"`.  
+Please note that this is a fairly simple implementation of srcset, and only the `w` descriptor is available for now. If you don't supply a `sizes` parameter, the browser will assume `"100vw"`.  
 
 Also note that the srcset spec is not supported in all browsers. Retcon doesn't queue up any polyfills, so you're free to use whatever you want to ensure support in older browsers – I recommend [Picturefill](http://scottjehl.github.io/picturefill/).  
 
