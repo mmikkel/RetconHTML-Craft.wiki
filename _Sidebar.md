@@ -11,6 +11,7 @@
 
 **DOM manipulation**  
 [Add/replace attributes](https://github.com/mmikkel/RetconHTML-Craft/wiki/Attr)  
+[Rename attributes](https://github.com/mmikkel/RetconHTML-Craft/wiki/renameAttr)  
 [Wrap elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Wrap)  
 [Unwrap elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Unwrap)  
 [Remove elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Remove)  
