@@ -1,4 +1,4 @@
-Convert/change tag types/names, e.g. p => span, or remove tag(s) completely, retaining content (like an inverse `striptags`).
+Convert/change tag types/names (e.g. `<p>` to `<span>`), or remove tag(s) completely, retaining content (like an inverse `striptags`!).
 
 ## Usage/examples
 
