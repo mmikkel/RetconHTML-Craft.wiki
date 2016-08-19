@@ -11,13 +11,13 @@
 [Add missing alt tags](https://github.com/mmikkel/RetconHTML-Craft/wiki/AutoAlt)  
 
 **DOM manipulation**  
-[Add/replace attributes](https://github.com/mmikkel/RetconHTML-Craft/wiki/Attr)  
+[Add, replace or remove attributes](https://github.com/mmikkel/RetconHTML-Craft/wiki/Attr)  
 [Rename attributes](https://github.com/mmikkel/RetconHTML-Craft/wiki/renameAttr)  
 [Wrap elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Wrap)  
 [Unwrap elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Unwrap)  
 [Remove elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Remove)  
 [Extract elements](https://github.com/mmikkel/RetconHTML-Craft/wiki/Only)  
-[Change tag type/name](https://github.com/mmikkel/RetconHTML-Craft/wiki/Change)  
+[Change tag name or remove tags completely, retaining content](https://github.com/mmikkel/RetconHTML-Craft/wiki/Change)  
 [Inject content](https://github.com/mmikkel/RetconHTML-Craft/wiki/Inject)   
 [Correct header hierarchy](https://github.com/mmikkel/RetconHTML-Craft/wiki/HTagCorrect)  
 
